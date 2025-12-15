@@ -12,8 +12,8 @@ export default function App() {
   const [audioProcessing, setAudioProcessing] = useState(false);
 
   // OpenAI API Configuration
-  const OPENAI_API_KEY = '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'; // Replace with your actual OpenAI API key
-  const PROMPT_ID = 'pmpt_6914b12e79108190a09fafa212f33c85078a6e55f500fe4e';
+  const OPENAI_API_KEY = import.meta.env.VITE_OPENAI_API_KEY;
+const PROMPT_ID = import.meta.env.VITE_OPENAI_PROMPT_ID;
 
   // Function to process transcript with OpenAI API
   const processTranscript = async (text) => {
