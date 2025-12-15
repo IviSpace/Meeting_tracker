@@ -13,7 +13,7 @@ export default function App() {
 
   // OpenAI API Configuration
   const OPENAI_API_KEY = import.meta.env.VITE_OPENAI_API_KEY;
-const PROMPT_ID = import.meta.env.VITE_OPENAI_PROMPT_ID;
+  const PROMPT_ID = import.meta.env.VITE_OPENAI_PROMPT_ID;
 
   // Function to process transcript with OpenAI API
   const processTranscript = async (text) => {
